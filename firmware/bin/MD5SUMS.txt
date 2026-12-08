@@ -1,0 +1,3 @@
+7929c21f48ef29124e7ddd62fb87958e  shadow_prism_241.bin
+89093eeaf5858c64cbe5ca0155e596d3  bootloader.bin
+cb3debf156ba2d98fe45ca76d1af7970  partition-table.bin

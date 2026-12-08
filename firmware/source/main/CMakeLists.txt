@@ -1,0 +1,37 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "board.c"
+        "sensors.c"
+        "gps.c"
+        "espnow_rx.c"
+        "flight_data.c"
+        "pfd_ui.c"
+        "console.c"
+        "battery.c"
+        "sdcard.c"
+        "kml.c"
+        "kml_clean.c"
+        "recorder.c"
+        "webmgr.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        esp_lcd
+        esp_driver_gpio
+        esp_driver_i2c
+        esp_driver_spi
+        esp_driver_uart
+        esp_timer
+        esp_wifi
+        esp_event
+        esp_netif
+        nvs_flash
+        console
+        esp_psram
+        esp_adc
+        esp_http_server
+        fatfs
+        sdmmc
+        esp_driver_sdmmc
+        mdns
+)

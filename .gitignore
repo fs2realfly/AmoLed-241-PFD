@@ -1,0 +1,25 @@
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ESP-IDF / Build outputs
+firmware/source/build/
+firmware/source/sdkconfig
+firmware/source/sdkconfig.old
+firmware/source/managed_components/
+*.o
+*.d
